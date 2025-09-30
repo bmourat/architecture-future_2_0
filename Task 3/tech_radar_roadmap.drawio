@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="Технический радар и роадмап" id="DNLq_Ha_pFUkavhpBZwT">
+    <mxGraphModel dx="1186" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-2" value="&lt;b&gt;ТЕХНИЧЕСКИЙ РАДАР&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="80" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-3" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;ADOPT&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;Внедряем активно" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontColor=#000000;verticalAlign=top;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="120" width="150" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-4" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;TRIAL&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;Пилотируем" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontColor=#000000;fontSize=11;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="220" y="120" width="150" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-5" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;ASSESS&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;Изучаем" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#000000;verticalAlign=top;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="390" y="120" width="150" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-6" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;HOLD&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;Прекращаем" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontColor=#000000;fontSize=11;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="560" y="120" width="150" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-7" value="• Apache Kafka&lt;br&gt;• Data Mesh&lt;br&gt;• React/Angular&lt;br&gt;• Snowflake&lt;br&gt;• Kubernetes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="140" width="130" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-8" value="• Apache Airflow&lt;br style=&quot;font-size: 11px;&quot;&gt;• GraphQL&lt;br style=&quot;font-size: 11px;&quot;&gt;• gRPC&lt;br style=&quot;font-size: 11px;&quot;&gt;• Data Contracts&lt;br style=&quot;font-size: 11px;&quot;&gt;• OAuth 2.1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="230" y="140" width="130" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-9" value="• Apache Flink&lt;br&gt;• Data Quality&lt;br&gt;• MLflow&lt;br&gt;• S3/ADLS Gen2&lt;br&gt;• Open Policy Agent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="400" y="140" width="130" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-10" value="• SQL Server 2008&lt;br&gt;• Power Builder&lt;br&gt;• Монолитный DWH&lt;br&gt;• Прямые SQL запросы&lt;br&gt;• Кастомные ETL" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="570" y="140" width="130" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-11" value="&lt;b&gt;РОАДМАП ТРАНСФОРМАЦИИ (12 МЕСЯЦЕВ)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="350" width="600" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-12" value="" style="endArrow=classic;html=1;rounded=0;fontSize=12;strokeWidth=2;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="400" as="sourcePoint" />
+            <mxPoint x="700" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-13" value="M1-3" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="410" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-14" value="M4-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="410" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-15" value="M7-9" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="400" y="410" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-16" value="M10-12" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="550" y="410" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-17" value="&lt;b&gt;Этап 1: Фундамент&lt;/b&gt;&lt;br&gt;• Шина событий (Kafka)&lt;br&gt;• Data Lake (S3)&lt;br&gt;• Базовые API&lt;br&gt;• Команда: 5 инженеров" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="50" y="450" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-18" value="&lt;b&gt;Этап 2: Data Mesh&lt;/b&gt;&lt;br&gt;• Доменные сервисы&lt;br&gt;• Data Marketplace&lt;br&gt;• Миграция данных&lt;br&gt;• Команда: 8 инженеров" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="250" y="450" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-19" value="&lt;b&gt;Этап 3: Портал&lt;/b&gt;&lt;br&gt;• Веб-интерфейс&lt;br&gt;• Конструктор отчетов&lt;br&gt;• BI интеграция&lt;br&gt;• Команда: 6 инженеров" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="450" y="450" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-20" value="&lt;b&gt;Этап 4: Оптимизация&lt;/b&gt;&lt;br&gt;• Производительность&lt;br&gt;• Безопасность&lt;br&gt;• Мониторинг&lt;br&gt;• Команда: 4 инженера" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="550" y="450" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-21" value="&lt;b&gt;РЕЗУЛЬТАТЫ:&lt;/b&gt;&lt;br&gt;• +80% скорость отчетов&lt;br&gt;• -60% время разработки&lt;br&gt;• Самообслуживание данных&lt;br&gt;• Масштабируемость" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="50" y="570" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-22" value="&lt;b&gt;РЕСУРСЫ:&lt;/b&gt;&lt;br&gt;• Бюджет: $1.2M&lt;br&gt;• Команда: 15-23 чел&lt;br&gt;• Инфраструктура: Cloud&lt;br&gt;• Обучение: 200 часов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="350" y="570" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-23" value="&lt;b&gt;ОБОСНОВАНИЕ ИЗМЕНЕНИЙ:&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="690" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dM0X21fkYVHeY_7ClF4k-24" value="• &lt;b&gt;Data Mesh&lt;/b&gt;: Устраняет bottleneck DWH, позволяет независимое развитие доменов&lt;br&gt;• &lt;b&gt;Kafka&lt;/b&gt;: Обеспечивает асинхронность, масштабируемость и отказоустойчивость&lt;br&gt;• &lt;b&gt;Cloud хранилища&lt;/b&gt;: Снижают costs, обеспечивают elasticity&lt;br&gt;• &lt;b&gt;Современный стек&lt;/b&gt;: Привлекает таланты, уменьшает техдолг&lt;br&gt;• &lt;b&gt;Самообслуживание&lt;/b&gt;: Ускоряет time-to-market, снижает нагрузку на IT" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="720" width="700" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
